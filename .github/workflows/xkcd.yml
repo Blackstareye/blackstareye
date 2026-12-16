@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch random XKCD
-        run: python scripts/xkcd.py
+        run: python xkcd.py
 
       - name: Commit README update
         run: |
