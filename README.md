@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Principle of Explosion (#704)](https://xkcd.com/704/)
+### 🎲 Random XKCD: [Salary Negotiation (#2597)](https://xkcd.com/2597/)
 
-[![Principle of Explosion](https://imgs.xkcd.com/comics/principle_of_explosion.png)](https://xkcd.com/704/)
+[![Salary Negotiation](https://imgs.xkcd.com/comics/salary_negotiation.png)](https://xkcd.com/2597/)
 
-> You want me to pick up waffle cones? Oh, right, for the wine. One sec, let me just derive your son's credit card number and I'll be on my way.
+> "We can do 0.33 or 0.34, but our payroll software doesn't allow us to--" "NO DEAL."
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
