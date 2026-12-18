@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Salary Negotiation (#2597)](https://xkcd.com/2597/)
+### 🎲 Random XKCD: [Insanity (#1657)](https://xkcd.com/1657/)
 
-[![Salary Negotiation](https://imgs.xkcd.com/comics/salary_negotiation.png)](https://xkcd.com/2597/)
+[![Insanity](https://imgs.xkcd.com/comics/insanity.png)](https://xkcd.com/1657/)
 
-> "We can do 0.33 or 0.34, but our payroll software doesn't allow us to--" "NO DEAL."
+> I looked up "insanity" in like 10 different dictionaries and none of them said anything like that. Neither did the DSM-4. But I'll keep looking. Maybe it's in the DSM-5!
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
