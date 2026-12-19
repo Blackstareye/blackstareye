@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Insanity (#1657)](https://xkcd.com/1657/)
+### 🎲 Random XKCD: [Future Archaeology (#1748)](https://xkcd.com/1748/)
 
-[![Insanity](https://imgs.xkcd.com/comics/insanity.png)](https://xkcd.com/1657/)
+[![Future Archaeology](https://imgs.xkcd.com/comics/future_archaeology.png)](https://xkcd.com/1748/)
 
-> I looked up "insanity" in like 10 different dictionaries and none of them said anything like that. Neither did the DSM-4. But I'll keep looking. Maybe it's in the DSM-5!
+> "The only link we've found between the two documents is that a fragment of the Noah one mentions Aaron's brother Moses parting an ocean. Is that right?" "... yes. Yes, exactly."
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
