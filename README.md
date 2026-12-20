@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Future Archaeology (#1748)](https://xkcd.com/1748/)
+### 🎲 Random XKCD: [Tesla Coil (#298)](https://xkcd.com/298/)
 
-[![Future Archaeology](https://imgs.xkcd.com/comics/future_archaeology.png)](https://xkcd.com/1748/)
+[![Tesla Coil](https://imgs.xkcd.com/comics/tesla_coil.png)](https://xkcd.com/298/)
 
-> "The only link we've found between the two documents is that a fragment of the Noah one mentions Aaron's brother Moses parting an ocean. Is that right?" "... yes. Yes, exactly."
+> For scientists, this can be the hardest thing about dreams.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
