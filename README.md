@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Tesla Coil (#298)](https://xkcd.com/298/)
+### 🎲 Random XKCD: [Real Programmers (#378)](https://xkcd.com/378/)
 
-[![Tesla Coil](https://imgs.xkcd.com/comics/tesla_coil.png)](https://xkcd.com/298/)
+[![Real Programmers](https://imgs.xkcd.com/comics/real_programmers.png)](https://xkcd.com/378/)
 
-> For scientists, this can be the hardest thing about dreams.
+> Real programmers set the universal constants at the start such that the universe evolves to contain the disk with the data they want.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
