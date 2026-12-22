@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Real Programmers (#378)](https://xkcd.com/378/)
+### 🎲 Random XKCD: [Humans (#1527)](https://xkcd.com/1527/)
 
-[![Real Programmers](https://imgs.xkcd.com/comics/real_programmers.png)](https://xkcd.com/378/)
+[![Humans](https://imgs.xkcd.com/comics/humans.png)](https://xkcd.com/1527/)
 
-> Real programmers set the universal constants at the start such that the universe evolves to contain the disk with the data they want.
+> At this point, if we're going to keep insisting on portraying dinosaurs as featherless because it's "cooler", it's time to apply that same logic to art involving bald eagles.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
