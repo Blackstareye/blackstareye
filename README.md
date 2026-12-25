@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [College Knowledge (#2771)](https://xkcd.com/2771/)
+### 🎲 Random XKCD: [Umwelt (#1037)](https://xkcd.com/1037/)
 
-[![College Knowledge](https://imgs.xkcd.com/comics/college_knowledge.png)](https://xkcd.com/2771/)
+[![Umwelt](https://imgs.xkcd.com/comics/reviews.png)](https://xkcd.com/1037/)
 
-> 'Your chitin armor is no match for our iron-tipped stingers! Better go hide in your jars!' --common playground taunt
+> Umwelt is the idea that because their senses pick up on different things, different animals in the same ecosystem actually live in very different worlds. Everything about you shapes the world you inhabit--from your ideology to your glasses prescription to your web browser.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
