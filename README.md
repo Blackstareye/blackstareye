@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Umwelt (#1037)](https://xkcd.com/1037/)
+### 🎲 Random XKCD: [Set in the Present (#2384)](https://xkcd.com/2384/)
 
-[![Umwelt](https://imgs.xkcd.com/comics/reviews.png)](https://xkcd.com/1037/)
+[![Set in the Present](https://imgs.xkcd.com/comics/set_in_the_present.png)](https://xkcd.com/2384/)
 
-> Umwelt is the idea that because their senses pick up on different things, different animals in the same ecosystem actually live in very different worlds. Everything about you shapes the world you inhabit--from your ideology to your glasses prescription to your web browser.
+> She referenced Billie Eilish, so this must be getting pretty close to the pandemic. But we've seen the last two years in-universe, so if it's set in the future, they must be in at least 2023 by now. [*adds thumbtacks and string to wall*]
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
