@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Set in the Present (#2384)](https://xkcd.com/2384/)
+### 🎲 Random XKCD: [-Style Pizza (#3142)](https://xkcd.com/3142/)
 
-[![Set in the Present](https://imgs.xkcd.com/comics/set_in_the_present.png)](https://xkcd.com/2384/)
+[![-Style Pizza](https://imgs.xkcd.com/comics/city_style_pizza.png)](https://xkcd.com/3142/)
 
-> She referenced Billie Eilish, so this must be getting pretty close to the pandemic. But we've seen the last two years in-universe, so if it's set in the future, they must be in at least 2023 by now. [*adds thumbtacks and string to wall*]
+> If you want to see true audacity, do an image search for 'Altoona-style pizza.'
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
