@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [-Style Pizza (#3142)](https://xkcd.com/3142/)
+### 🎲 Random XKCD: [Time Capsule (#1617)](https://xkcd.com/1617/)
 
-[![-Style Pizza](https://imgs.xkcd.com/comics/city_style_pizza.png)](https://xkcd.com/3142/)
+[![Time Capsule](https://imgs.xkcd.com/comics/time_capsule.png)](https://xkcd.com/1617/)
 
-> If you want to see true audacity, do an image search for 'Altoona-style pizza.'
+> Oh no, I changed the future and now I'm disappearing! Wait, never mind, it was just my hat slipping down over my eyes.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
