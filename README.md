@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Time Capsule (#1617)](https://xkcd.com/1617/)
+### 🎲 Random XKCD: [Network Configuration (#2949)](https://xkcd.com/2949/)
 
-[![Time Capsule](https://imgs.xkcd.com/comics/time_capsule.png)](https://xkcd.com/1617/)
+[![Network Configuration](https://imgs.xkcd.com/comics/network_configuration.png)](https://xkcd.com/2949/)
 
-> Oh no, I changed the future and now I'm disappearing! Wait, never mind, it was just my hat slipping down over my eyes.
+> If you repeatedly rerun the development of technological civilization, it turns out that for some reason the only constant is that there is always a networking utility called 'netcat', though it does a different thing in each one.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
