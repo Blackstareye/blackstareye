@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Network Configuration (#2949)](https://xkcd.com/2949/)
+### 🎲 Random XKCD: [Steal This Comic (#488)](https://xkcd.com/488/)
 
-[![Network Configuration](https://imgs.xkcd.com/comics/network_configuration.png)](https://xkcd.com/2949/)
+[![Steal This Comic](https://imgs.xkcd.com/comics/steal_this_comic.png)](https://xkcd.com/488/)
 
-> If you repeatedly rerun the development of technological civilization, it turns out that for some reason the only constant is that there is always a networking utility called 'netcat', though it does a different thing in each one.
+> I spent more time trying to get an audible.com audio book playing than it took to listen to the book.  I have lost every other piece of DRM-locked music I have paid for.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
