@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Steal This Comic (#488)](https://xkcd.com/488/)
+### 🎲 Random XKCD: [Brain Hemispheres (#2120)](https://xkcd.com/2120/)
 
-[![Steal This Comic](https://imgs.xkcd.com/comics/steal_this_comic.png)](https://xkcd.com/488/)
+[![Brain Hemispheres](https://imgs.xkcd.com/comics/brain_hemispheres.png)](https://xkcd.com/2120/)
 
-> I spent more time trying to get an audible.com audio book playing than it took to listen to the book.  I have lost every other piece of DRM-locked music I have paid for.
+> Neurologically speaking, the LEFT hand is actually the one at the end of the RIGHT arm.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
