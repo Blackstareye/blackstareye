@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [Brain Hemispheres (#2120)](https://xkcd.com/2120/)
+### 🎲 Random XKCD: [The Important Field (#970)](https://xkcd.com/970/)
 
-[![Brain Hemispheres](https://imgs.xkcd.com/comics/brain_hemispheres.png)](https://xkcd.com/2120/)
+[![The Important Field](https://imgs.xkcd.com/comics/the_important_field.png)](https://xkcd.com/970/)
 
-> Neurologically speaking, the LEFT hand is actually the one at the end of the RIGHT arm.
+> I hear in some places, you need one form of ID to buy a gun, but two to pay for it by check. It's interesting who has what incentives to care about what mistakes.
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
