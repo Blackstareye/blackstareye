@@ -1,11 +1,11 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 <!-- XKCD_START -->
-### 🎲 Random XKCD: [The Important Field (#970)](https://xkcd.com/970/)
+### 🎲 Random XKCD: [Chaos (#1399)](https://xkcd.com/1399/)
 
-[![The Important Field](https://imgs.xkcd.com/comics/the_important_field.png)](https://xkcd.com/970/)
+[![Chaos](https://imgs.xkcd.com/comics/chaos.png)](https://xkcd.com/1399/)
 
-> I hear in some places, you need one form of ID to buy a gun, but two to pay for it by check. It's interesting who has what incentives to care about what mistakes.
+> Although the oral exam for the doctorate was just 'can you do that weird laugh?'
 
 <sub>Comic by [xkcd](https://xkcd.com/), licensed under
 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).</sub>
